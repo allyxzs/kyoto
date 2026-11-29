@@ -1,6 +1,9 @@
 <div align="center">
-  <img src="public/kyoto-mark.svg" width="72" alt="Kyoto logo" />
-  <h1>Kyoto</h1>
+  <img
+  src="https://raw.githubusercontent.com/allyxzs/kyoto/main/kyoto-mark.svg"
+  width="72"
+  alt="Kyoto logo"
+/>
   <p><strong>Seu próximo “oi” começa com um bom portfólio.</strong></p>
   <p>Um estúdio simples para transformar cinco respostas em uma presença profissional pronta para editar.</p>
   <p>
@@ -11,7 +14,7 @@
   </p>
 </div>
 
-![Prévia da interface Kyoto](public/kyoto-preview.svg)
+![Prévia da interface Kyoto](https://raw.githubusercontent.com/allyxzs/kyoto/main/kyoto-preview.svg)
 
 ## Uma boa apresentação, sem começar do zero
 
