@@ -33,7 +33,7 @@ Kyoto guia a pessoa por cinco perguntas curtas e monta dois materiais que podem 
 
 ## Prévia
 
-![Kyoto em ação — perguntas e prévia do portfólio](public/kyoto-preview.svg)
+![Kyoto em ação — perguntas e prévia do portfólio](https://raw.githubusercontent.com/allyxzs/kyoto/main/kyoto-preview.svg)
 
 ## Tecnologias
 
